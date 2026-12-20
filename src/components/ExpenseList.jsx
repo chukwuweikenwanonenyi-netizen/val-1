@@ -83,6 +83,7 @@ export default function ExpenseList({ expenses, onDelete, onExport, onReset }) {
               type="button"
               onClick={() => setFilter(name)}
               aria-pressed={active}
+              aria-label={`Filter: ${name}`}
               className={`focus-ring inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
                 active
                   ? 'bg-indigo-600 text-white shadow-sm shadow-indigo-600/25'
@@ -200,6 +201,7 @@ export default function ExpenseList({ expenses, onDelete, onExport, onReset }) {
                 ref={confirmRef}
                 type="button"
                 onClick={confirmReset}
+                aria-label="Confirm reset month"
                 className="focus-ring rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm shadow-rose-600/20 transition hover:bg-rose-700"
               >
                 Reset Month
