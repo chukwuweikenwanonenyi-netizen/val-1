@@ -1,0 +1,13 @@
+{
+  "name": "daily-expense-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A clean, responsive daily expense & budget tracker. React + Tailwind CSS, static, zero backend.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server.js"
+  }
+}
